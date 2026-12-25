@@ -1,6 +1,17 @@
 # sp-lianban — 《枫叶·联办》远程清单
 
-本仓库只存放《枫叶·联办》插件（SPMod 独立插件，mod id `sp_lianban`）的**远程联办清单**，不含插件代码。
+本仓库存放《枫叶·联办》插件（SPMod 独立插件，mod id `sp_lianban`）的**远程联办清单**；插件安装包通过本仓库的 Releases 发布，仓库内不含插件源码与私钥。
+
+## 插件下载（Releases）
+
+最新版：**v0.1.6**（联机握手不再检查联办模组，装不装、装哪个版本都能进房）
+
+- `Lianban_v0.1.6_Install.zip`：一键安装版（解压后双击「一键安装.bat」）
+- `Lianban_v0.1.6_Manual.zip`：手动安装版（mods 文件夹 + override.cfg autoload）
+
+下载地址：https://github.com/fengle-cn/sp-lianban/releases/latest
+
+SPMod v0.8.12 一键安装包已内置本插件 v0.1.6（安装后可选是否安装）。进游戏后按 F7 打开联办面板。
 
 - `bans.json`：联办清单（签名原文）
 - `bans.json.sig`：发布者 RSA-2048 私钥对 `bans.json` 的签名（Base64）
