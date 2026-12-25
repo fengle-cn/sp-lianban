@@ -1,19 +1,9 @@
 {
   "schema": 1,
-  "updated_at": 1798213527,
+  "updated_at": 1798213639,
   "appeal_qq_group": "1139109434",
   "appeal_text": "进群后发送你的 SteamID 和申诉说明，管理会在 48 小时内复查",
   "report_form_url": "https://my.feishu.cn/share/base/shrc6qZYdyNW6ibeLBa5Ts3Olde",
   "public_list_url": "https://my.feishu.cn/share/base/dashboard/shrc6mkHZckFIreVpo3Pm7llITc",
-  "entries": [
-    {
-      "steam_id": "76561199364639635",
-      "nickname": "测试",
-      "source": "枫叶社区联办",
-      "reason": "测试",
-      "evidence": [],
-      "banned_at": 1798212121,
-      "expires_at": 2208873600
-    }
-  ]
+  "entries": []
 }
