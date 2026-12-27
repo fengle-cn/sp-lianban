@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": 1798215076,
+  "updated_at": 1798391804,
   "appeal_qq_group": "1139109434",
   "appeal_text": "进群后发送你的 SteamID 和申诉说明，管理会在 48 小时内复查",
   "report_form_url": "https://my.feishu.cn/share/base/shrc6qZYdyNW6ibeLBa5Ts3Olde",
@@ -23,6 +23,15 @@
       "evidence": [],
       "banned_at": 1798214400,
       "expires_at": 2208873600
+    },
+    {
+      "steam_id": "76561199664857337",
+      "nickname": "梦泪CCC",
+      "source": "枫叶社区联办",
+      "reason": "外挂作弊",
+      "evidence": [],
+      "banned_at": 1798391497,
+      "expires_at": 1896105600
     }
   ]
 }
