@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": 1798391804,
+  "updated_at": 1798814557,
   "appeal_qq_group": "1139109434",
   "appeal_text": "进群后发送你的 SteamID 和申诉说明，管理会在 48 小时内复查",
   "report_form_url": "https://my.feishu.cn/share/base/shrc6qZYdyNW6ibeLBa5Ts3Olde",
@@ -32,6 +32,15 @@
       "evidence": [],
       "banned_at": 1798391497,
       "expires_at": 1896105600
+    },
+    {
+      "steam_id": "76561199816612507",
+      "nickname": "我丢雷落母",
+      "source": "枫叶社区联办",
+      "reason": "外挂自爆",
+      "evidence": [],
+      "banned_at": 1798814460,
+      "expires_at": 2177424000
     }
   ]
 }
